@@ -1,4 +1,7 @@
 # newCalendar
+
+> 2023年、JavaScript を学び始めたころに作った学習用の作品です。今は更新していません。
+
 JavaScript学習のアウトプットも兼ねて、昨年作成したカレンダーを大幅に改良して作り直しました。
 
 ![calender_readme_img](https://github.com/yamabukiruri/newCalendar/assets/112258108/15dd74d6-a1e3-485a-be54-e91a3a3575a6)
